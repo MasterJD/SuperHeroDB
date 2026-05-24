@@ -1,0 +1,50 @@
+<form class="container" [formGroup]="formulario">
+
+    <mat-tab-group mat-stretch-tabs>
+        <mat-tab label="BUSCAR">
+            <br>
+            <br>
+            <h1 class="texto">FILTROS</h1>
+            <mat-divider class="divider" class="texto"></mat-divider>
+
+            <mat-form-field class="elemento">
+                <mat-label>EDITORIAL:</mat-label>
+                <input class="texto" type="text" matInput formControlName="editorial">
+                <mat-icon matSuffix class="texto">find_in_page</mat-icon>
+            </mat-form-field>
+
+            <mat-form-field class="elemento">
+                <mat-label>PODERES:</mat-label>
+                <input class="texto" type="text" matInput formControlName="poderes">
+                <mat-icon matSuffix class="texto">sports_kabaddi</mat-icon>
+            </mat-form-field>
+
+            <h1 class="texto">SEXO:</h1>
+            <mat-radio-group class="radio-group" formControlName="sexo">
+                <mat-radio-button class="texto" value="1">Masculino</mat-radio-button>
+                <mat-radio-button class="texto" value="2">Femenino</mat-radio-button>
+            </mat-radio-group>
+            <br>
+            <br>
+            <button class="boton" mat-raised-button type="submit" color="primary">BUSCAR</button>
+        </mat-tab>
+
+        <mat-tab label="HEROES">
+                        <div class="heroes-grid">
+                            <mat-card *ngFor="let h of heroes" class="hero-card">
+                                <mat-card-title>{{ h.nombre }}</mat-card-title>
+                                <mat-card-subtitle>{{ h.editorial }} — {{ h.priaparicion }}</mat-card-subtitle>
+                                <mat-card-content>
+                                    <p><strong>Poderes:</strong> {{ h.poder || 'N/A' }}</p>
+                                    <p><strong>Películas:</strong> {{ h.peliculas || 'N/A' }}</p>
+                                    <p>{{ h.historia }}</p>
+                                </mat-card-content>
+                            </mat-card>
+                        </div>
+        </mat-tab>
+
+    </mat-tab-group>
+
+
+
+</form>

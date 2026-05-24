@@ -1,0 +1,14 @@
+<div class="container">
+    <h1 mat-dialog-title>INGRESE UN PODER DE HEROE</h1>
+    <br>
+    <div mat-dialog-content>
+        <mat-form-field class="elemento">
+            <mat-label>PODER:</mat-label>
+            <mat-icon matSuffix class="texto">sports_kabaddi</mat-icon>
+            <input matInput [(ngModel)]="data.poder">
+        </mat-form-field>
+    </div>
+    <div mat-dialog-actions>
+        <button mat-button [mat-dialog-close]="data.poder" class="boton" cdkFocusInitial>AGREGAR PODER</button>
+    </div>
+</div>

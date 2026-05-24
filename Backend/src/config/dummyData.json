@@ -1,0 +1,20 @@
+{
+  "HEROE": [
+    { "id": 1, "nombre": "Superman", "historia": "Kryptoniano con superfuerza", "sexo": 1, "priaparicion": "1938-06-01", "editorial": "DC" },
+    { "id": 2, "nombre": "Wonder Woman", "historia": "Amazon warrior", "sexo": 2, "priaparicion": "1941-12-01", "editorial": "DC" },
+    { "id": 3, "nombre": "Spider-Man", "historia": "Bitten by a radioactive spider", "sexo": 1, "priaparicion": "1962-08-01", "editorial": "Marvel" }
+  ],
+  "PODERES": [
+    { "id": 1, "heroeid": 1, "poder": "Vuelo" },
+    { "id": 2, "heroeid": 1, "poder": "Visión calorífica" },
+    { "id": 3, "heroeid": 2, "poder": "Fuerza" },
+    { "id": 4, "heroeid": 3, "poder": "Agilidad" }
+  ],
+  "PELICULAS": [
+    { "id": 1, "heroeid": 1, "pelicula": "Man of Steel" },
+    { "id": 2, "heroeid": 3, "pelicula": "Spider-Man: Homecoming" }
+  ],
+  "USUARIOS": [
+    { "id": 1, "username": "admin", "email": "admin@example.com", "password": "pass" }
+  ]
+}

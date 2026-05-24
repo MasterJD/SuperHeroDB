@@ -1,0 +1,39 @@
+.toolbar{
+  background-color: #E91E63;
+}
+.texto1{
+    cursor: pointer;
+    font-size: medium;
+    color: white;
+}
+.espacio {
+  flex: 1 1 auto;
+}
+.container{
+    width: calc(100%-40px);
+    padding: 20px;
+    margin-top: 50px;
+}
+.mat-tab-labels{
+    justify-content: center;
+}
+.divider{
+    background-color: black;
+}
+
+.elemento{
+    width: 100%;
+    font-size: x-large;;
+}
+.texto{
+    color: white;
+}
+.radio-group {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+.boton{
+    width: 100%;
+}

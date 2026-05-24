@@ -1,0 +1,62 @@
+<form class="container" [formGroup]="formulario">
+
+    <mat-divider class="divider" class="texto"></mat-divider>
+    <br>
+    <mat-form-field class="elemento">
+        <mat-label>NOMBRE DE HEROE:</mat-label>
+        <input class="texto" type="text" matInput formControlName="nombre">
+        <mat-icon matSuffix class="texto">face</mat-icon>
+    </mat-form-field>
+
+    <mat-form-field class="elemento">
+        <mat-label>HISTORIA DE HEROE:</mat-label>
+        <input class="texto" type="text" matInput formControlName="historia">
+        <mat-icon matSuffix class="texto">import_contacts</mat-icon>
+    </mat-form-field>
+
+    <mat-form-field class="elemento">
+        <mat-label>EDITORIAL:</mat-label>
+        <input class="texto" type="text" matInput formControlName="editorial">
+        <mat-icon matSuffix class="texto">library_books</mat-icon>
+    </mat-form-field>
+
+    <mat-form-field class="elemento">
+        <mat-label>PRIMERA APARICION:</mat-label>
+        <input class="texto" type="text" matInput formControlName="priaparicion">
+        <mat-icon matSuffix class="texto">portrait</mat-icon>
+    </mat-form-field>
+
+    <h1 class="texto">SEXO:</h1>
+    <mat-radio-group class="radio-group" formControlName="sexo">
+        <mat-radio-button class="texto" value="1">Masculino</mat-radio-button>
+        <mat-radio-button class="texto" value="2">Femenino</mat-radio-button>
+    </mat-radio-group>
+
+    <mat-form-field class="elemento">
+        <mat-label>PODER:</mat-label>
+        <input class="texto" type="text" matInput formControlName="poder">
+        <mat-icon matSuffix class="texto">sports_kabaddi</mat-icon>
+    </mat-form-field>
+    <mat-form-field class="elemento">
+        <mat-label>PELICULA:</mat-label>
+        <input class="texto" type="text" matInput formControlName="pelicula">
+        <mat-icon matSuffix class="texto">local_movies</mat-icon>
+    </mat-form-field>
+    <br>
+    <br>
+    <button mat-raised-button (click)="openPoder()" class="boton" color="primary">AGREGAR PODER</button>
+    <li *ngIf="poder" class="texto">
+        PODER: <i>{{poder}}</i>
+    </li>
+    <br>
+    <br>
+    <button mat-raised-button (click)="openPelicula()" class="boton" color="primary">AGREGAR PELICULA/SERIE</button>
+    <li *ngIf="pelicula" class="texto">
+        PELICULA: <i>{{pelicula}}</i>
+    </li>
+    <br>
+    <br>
+    <br>
+    <button (click)="guardarHeroe()" class="boton2" mat-raised-button type="submit" color="primary">GUARDAR</button>
+
+</form>

@@ -1,0 +1,16 @@
+<div class="container">
+    <h1 mat-dialog-title>INGRESE PELICULA/SERIE EN LA QUE APARECE</h1>
+    <br>
+    <div mat-dialog-content>
+        <mat-form-field class="elemento">
+            <mat-label>PELICULA/SERIE:</mat-label>
+            <mat-icon matSuffix class="texto">local_movies</mat-icon>
+            <input matInput [(ngModel)]="data.pelicula">
+        </mat-form-field>
+    </div>
+    <div mat-dialog-actions>
+        <button mat-button class="boton" [mat-dialog-close]="data.pelicula" class="boton" cdkFocusInitial>AGREGAR
+            PELICULA</button>
+
+    </div>
+</div>

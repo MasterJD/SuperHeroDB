@@ -1,0 +1,19 @@
+<mat-toolbar class="toolbar">
+    <span class="espacio"></span>
+    <mat-button-toggle-group name="fontStyle" aria-label="Font Style">
+        <mat-button-toggle (click)="irA('/consultar')" class="texto1">CONSULTAR</mat-button-toggle>
+
+        <mat-button-toggle class="texto1" *ngIf="auth.isLogin()"><button mat-button
+                [matMenuTriggerFor]="belowMenu">{{userDisplayName}}</button>
+            <mat-menu #belowMenu="matMenu" yPosition="below">
+                <button mat-menu-item (click)="irA('/ingreso')">INGRESO</button>
+                <button mat-menu-item (click)="logout()">LOGOUT</button>
+            </mat-menu>
+        </mat-button-toggle>
+        <mat-button-toggle class="texto1" *ngIf="!auth.isLogin()" (click)="irA('/login')">LOGIN
+        </mat-button-toggle>
+    </mat-button-toggle-group>
+
+</mat-toolbar>
+
+<router-outlet></router-outlet>

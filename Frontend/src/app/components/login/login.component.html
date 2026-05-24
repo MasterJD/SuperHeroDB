@@ -1,0 +1,27 @@
+<form class="container" [formGroup]="formulario">
+
+    <mat-divider class="divider" class="texto"></mat-divider>
+    <br>
+    <mat-form-field class="elemento">
+        <mat-label>USUARIO:</mat-label>
+        <input class="texto" type="email"
+            pattern="/^[a-zA-Z0-9.!#$%&’*+/=?^_`{|}~-]+@[a-zA-Z0-9-]+(?:\.[a-zA-Z0-9-]+)*$/" matInput
+            formControlName="email">
+        <mat-icon matSuffix class="texto">account_circle</mat-icon>
+    </mat-form-field>
+
+    <mat-form-field class="elemento">
+        <mat-label>PASSWORD:</mat-label>
+        <input class="texto" type="password" matInput formControlName="password">
+        <mat-icon matSuffix class="texto">vpn_key</mat-icon>
+    </mat-form-field>
+
+    <button (click)="login()" class="boton" mat-raised-button color="primary">LOGIN</button>
+    <br>
+    <br>
+    <button (click)="irA('/registrarse')" class="boton2" mat-raised-button type="submit" color="primary">¿No tienes
+        cuenta?, Registrate
+        Aqui!</button>
+
+
+</form>
